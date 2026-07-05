@@ -1,0 +1,317 @@
+/*=========================================
+        VARIABLES CSS
+=========================================*/
+
+:root{
+
+    --azul-hielo:#D3EAF3;
+    --verde-menta:#CDE8DC;
+    --lavanda:#DDD9EB;
+    --azul-profundo:#435C70;
+
+    --blanco:#ffffff;
+    --negro:#222222;
+    --gris:#6c757d;
+
+    --sombra:0 5px 15px rgba(0,0,0,.12);
+    --radio:15px;
+    --transicion:.3s ease;
+
+}
+
+/*=========================================
+        ESTILOS GENERALES
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background:var(--blanco);
+    color:var(--negro);
+    line-height:1.6;
+
+}
+
+section{
+
+    padding:70px 0;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+h1,h2,h3{
+
+    font-weight:bold;
+    color:var(--azul-profundo);
+
+}
+
+h1{
+
+    font-size:2.2rem;
+    margin-bottom:20px;
+
+}
+
+h2{
+
+    font-size:2rem;
+    margin-bottom:20px;
+
+}
+
+h3{
+
+    font-size:1.3rem;
+
+}
+
+p{
+
+    color:#555;
+    margin-bottom:15px;
+
+}
+
+ul{
+
+    list-style:none;
+    padding-left:0;
+
+}
+
+a{
+
+    text-decoration:none;
+    transition:var(--transicion);
+
+}
+
+button{
+
+    transition:var(--transicion);
+
+}
+
+/*=========================================
+        BOTONES
+=========================================*/
+
+.btn-principal{
+
+    background:var(--azul-profundo);
+    color:white;
+    padding:12px 28px;
+    border-radius:40px;
+    font-weight:bold;
+    border:none;
+
+}
+
+.btn-principal:hover{
+
+    background:var(--verde-menta);
+    color:var(--azul-profundo);
+
+}
+
+/*=========================================
+        TARJETAS
+=========================================*/
+
+.card{
+
+    border:none;
+    border-radius:var(--radio);
+    overflow:hidden;
+    box-shadow:var(--sombra);
+
+}
+
+.card img{
+
+    width:100%;
+
+}
+
+/*=========================================
+        FORMULARIOS
+=========================================*/
+
+.form-control,
+.form-select{
+
+    border-radius:10px;
+    padding:12px;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:var(--azul-profundo);
+    box-shadow:none;
+
+}
+
+/*=========================================
+        ICONOS
+=========================================*/
+
+.fa-solid,
+.fa-brands{
+
+    transition:var(--transicion);
+
+}
+
+.fa-solid:hover,
+.fa-brands:hover{
+
+    transform:scale(1.08);
+
+}
+
+/*=========================================
+        FOOTER GENERAL
+=========================================*/
+
+footer{
+
+    background:var(--azul-profundo);
+    color:white;
+    padding:50px 0 20px;
+
+}
+
+footer h3{
+
+    color:white;
+
+}
+
+footer p{
+
+    color:#e9e9e9;
+
+}
+
+footer a{
+
+    color:white;
+
+}
+
+footer a:hover{
+
+    color:var(--verde-menta);
+
+}
+
+footer hr{
+
+    border-color:rgba(255,255,255,.2);
+
+}
+
+/*=========================================
+        UTILIDADES
+=========================================*/
+
+.sombra{
+
+    box-shadow:var(--sombra);
+
+}
+
+.redondeado{
+
+    border-radius:var(--radio);
+
+}
+
+.fondo-azul{
+
+    background:var(--azul-hielo);
+
+}
+
+.fondo-verde{
+
+    background:var(--verde-menta);
+
+}
+
+.fondo-lavanda{
+
+    background:var(--lavanda);
+
+}
+
+.texto-centro{
+
+    text-align:center;
+
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+/* Tablet */
+
+@media(min-width:768px){
+
+    h1{
+
+        font-size:2.8rem;
+
+    }
+
+    h2{
+
+        font-size:2.3rem;
+
+    }
+
+}
+
+/* Computadora */
+
+@media(min-width:992px){
+
+    h1{
+
+        font-size:3.3rem;
+
+    }
+
+    h2{
+
+        font-size:2.6rem;
+
+    }
+
+    section{
+
+        padding:90px 0;
+
+    }
+
+}
